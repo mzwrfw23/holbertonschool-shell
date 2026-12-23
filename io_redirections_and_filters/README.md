@@ -16,3 +16,4 @@
 - 12-newest_files: displays the 10 newest files in the current directory, from the newest to the oldest.
 - 13-unique: takes a list of words as input and prints only the words that appear exactly once, sorted.
 - 13-unique: takes a list of words as input and prints only the words that appear exactly once, sorted.
+- 14-findthatword: displays lines containing the pattern "root" from the file /etc/passwd.
