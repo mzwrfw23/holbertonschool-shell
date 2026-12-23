@@ -11,3 +11,4 @@
 - 8-James_Bond: sets the permissions of the file hello: no permission for the owner and the group, all permissions for other users.
 - 10-mirror_permissions: sets the mode of the file hello the same as the mode of the file olleh.
 - 11-directories_permissions: adds execute permission to all subdirectories of the current directory for the owner, the group owner and all other users.
+- 12-directory_permissions: creates a directory called my_dir with permissions 751 in the working directory.
